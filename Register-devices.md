@@ -2,7 +2,6 @@ To register a device simply perform a createLog request
 
 If you want to add more device configuration data us registerDevice API call
 
-`
         <?php
 	$url = 'http://YOUR-OWNCLOUD-INSTANCE/index.php/apps/sensorlogger/api/v1/createlog/';
 
@@ -27,5 +26,6 @@ If you want to add more device configuration data us registerDevice API call
 	curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
 	$response  = curl_exec($ch);
 	curl_close($ch);
-`
+
+
 
