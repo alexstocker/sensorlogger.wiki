@@ -27,7 +27,7 @@
 ```
 
 
-### If you want to add more device configuration data us registerDevice API call
+### If you want to add more device configuration data use registerDevice API call
 
 ```php
         $url = 'http://YOUR-OWNCLOUD-INSTANCE/index.php/apps/sensorlogger/api/v1/registerdevice/';
