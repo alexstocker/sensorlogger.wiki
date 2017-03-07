@@ -1,3 +1,3 @@
 Welcome to the sensorlogger wiki!
 
-Some examples and how to use sensorlogger
+Some instruction to [install](https://github.com/alexstocker/sensorlogger/wiki/Install) and [howto use SensorLogger](https://github.com/alexstocker/sensorlogger/wiki/Register-devices)
