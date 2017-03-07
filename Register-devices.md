@@ -1,6 +1,4 @@
-To register a device simply perform a createLog request
-
-If you want to add more device configuration data us registerDevice API call
+### To register a device simply perform a createLog request
 
 ```php
 	$url = 'http://YOUR-OWNCLOUD-INSTANCE/index.php/apps/sensorlogger/api/v1/createlog/';
@@ -28,4 +26,50 @@ If you want to add more device configuration data us registerDevice API call
 	curl_close($ch);
 ```
 
+
+### If you want to add more device configuration data us registerDevice API call
+
+```php
+        $url = 'http://YOUR-OWNCLOUD-INSTANCE/index.php/apps/sensorlogger/api/v1/registerdevice/';
+	
+	$data_json = "{
+	  \"_route\":\"sensorlogger.apisensorlogger.registerDevice\",
+	  \"deviceId\":\"231d2508-786d-400d-bc35-0273a38f664d\",
+	  \"deviceName\":\"Multi data sensor\",
+	  \"deviceType\": \"Indoor\",
+	  \"deviceGroup\": \"Wohnzimmer\",
+	  \"deviceParentGroup\": \"Wohnung\",
+	  \"deviceDataTypes\": [
+		{
+		  \"type\": \"temperature\",
+		  \"description\": \"Temperature\",
+		  \"unit\": \"°C\"
+		},
+		{
+		  \"type\": \"humidity\",
+		  \"description\": \"Humidity\",
+		  \"unit\": \"% r.F.\"
+		},
+		{
+		  \"type\": \"co2\",
+		  \"description\": \"Carbon dioxide\",
+		  \"unit\": \"ppm\"
+		}
+	  ]
+	}";
+	
+	$username = 'YOUR-USERNAME';
+	$token = 'YOUR-DEVICE-PASSWORD';
+	
+	$ch = curl_init();
+	curl_setopt($ch, CURLOPT_URL, $url);
+	curl_setopt($ch, CURLOPT_HTTPHEADER, array('Content-Type: application/json'));
+	curl_setopt($ch, CURLOPT_USERPWD, $username . ":" . $token);
+	curl_setopt($ch, CURLOPT_POST, 1);
+	curl_setopt($ch, CURLOPT_POSTFIELDS,$data_json);
+	curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+	$response  = curl_exec($ch);
+	curl_close($ch);
+
+```
 
