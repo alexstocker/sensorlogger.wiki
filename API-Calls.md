@@ -2,6 +2,8 @@
 
 ###Simple
 
+Endpoint: apps/sensorlogger/api/v1/createlog
+
 ```json
 {
   "date":"2017-03-03 12:30:47",
@@ -12,6 +14,8 @@
 ```
 
 ### Extended
+
+Endpoint: apps/sensorlogger/api/v1/createlog
 
 ```json
 {
@@ -36,6 +40,41 @@
 
 ##registerDevice
 
+Endpoint: apps/sensorlogger/api/v1/registerdevice/
 
+```json
+{
+  "deviceId":"231d2508-786d-400d-bc35-0273a38f664d",
+  "deviceName":"Multi data sensor",
+  "deviceType": "Indoor",
+  "deviceGroup": "Wohnzimmer",
+  "deviceParentGroup": "Wohnung Wien",
+  "deviceDataTypes": [
+    {
+      "type": "temperature",
+      "description": "Temperature",
+      "unit": "°C"
+    },
+    {
+      "type": "humidity",
+      "description": "Humidity",
+      "unit": "% r.F."
+    },
+    {
+      "type": "co2",
+      "description": "Carbon dioxide",
+      "unit": "ppm"
+    }
+  ]
+}
+```
 
 ##getDeviceDataTypes
+
+Endpoint: apps/sensorlogger/api/v1/getdevicedatatypes/
+
+```json
+{
+  "deviceId":"231d2508-786d-400d-bc35-0273a38f664d"
+}
+```
