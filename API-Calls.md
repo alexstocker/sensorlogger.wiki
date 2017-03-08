@@ -48,7 +48,7 @@ Endpoint: apps/sensorlogger/api/v1/registerdevice/
   "deviceName":"Multi data sensor",
   "deviceType": "Indoor",
   "deviceGroup": "Wohnzimmer",
-  "deviceParentGroup": "Wohnung Wien",
+  "deviceParentGroup": "Wohnung",
   "deviceDataTypes": [
     {
       "type": "temperature",
@@ -77,4 +77,36 @@ Endpoint: apps/sensorlogger/api/v1/getdevicedatatypes/
 {
   "deviceId":"231d2508-786d-400d-bc35-0273a38f664d"
 }
+```
+
+### Response
+
+```json
+[
+  {
+    "id":"4",
+    "description":"Carbon monoxide",
+    "type":"CO",
+    "short":"ppm"
+  },{
+    "id":"5",
+    "description":"Ethanol",
+    "type":"C2H6OH",
+    "short":"ppm"
+  },{
+    "id":"6",
+    "description":"Hydrogen",
+    "type":"H2",
+    "short":"ppm"
+  },{
+    "id":"7",
+    "description":"Ammonia",
+    "type":
+    "NH3","short":"ppm"
+  },{
+    "id":"8",
+    "description":"Methane",
+    "type":"CH4",
+    "short":"ppm"}
+]
 ```
