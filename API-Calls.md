@@ -40,7 +40,7 @@ Endpoint: apps/sensorlogger/api/v1/createlog
 
 ##registerDevice
 
-Endpoint: apps/sensorlogger/api/v1/registerdevice/
+Endpoint: apps/sensorlogger/api/v1/registerdevice
 
 ```json
 {
@@ -71,7 +71,7 @@ Endpoint: apps/sensorlogger/api/v1/registerdevice/
 
 ##getDeviceDataTypes
 
-Endpoint: apps/sensorlogger/api/v1/getdevicedatatypes/
+Endpoint: apps/sensorlogger/api/v1/getdevicedatatypes
 
 ```json
 {
