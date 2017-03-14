@@ -1,6 +1,6 @@
-##createLog
+## createLog
 
-###Simple
+### Simple
 
 Endpoint: apps/sensorlogger/api/v1/createlog
 
