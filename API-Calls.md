@@ -38,7 +38,7 @@ Endpoint: apps/sensorlogger/api/v1/createlog
 }
 ``` 
 
-##registerDevice
+## registerDevice
 
 Endpoint: apps/sensorlogger/api/v1/registerdevice
 
@@ -69,7 +69,7 @@ Endpoint: apps/sensorlogger/api/v1/registerdevice
 }
 ```
 
-##getDeviceDataTypes
+## getDeviceDataTypes
 
 Endpoint: apps/sensorlogger/api/v1/getdevicedatatypes
 
