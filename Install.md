@@ -1,5 +1,5 @@
 ## 1) Download and extract 
-SensorLogger to your owncloud apps/ directory or get it from the app store
+SensorLogger to your owncloud apps/ directory or get it from the app store ([apps.owncloud.com](https://apps.owncloud.com/content/show.php/SensorLogger?content=174814)/[apps.nextcloud.com](https://apps.nextcloud.com/apps/sensorlogger))
 
 ## 2) Activate SensorLogger App
 
