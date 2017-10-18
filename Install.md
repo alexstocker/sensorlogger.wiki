@@ -20,7 +20,7 @@ and set
 
 - login to your owncloud or nextcloud instance and have a look if you find a record in SensorLogger->List
 
-If this works, now you a registered device and your first log entry. So, you can go ahead and use the more addvanced...
+If this works, you have now registered a device and your first log entry. So, you can go ahead and use the more advanced...
 
 ## 5) [Register devices](https://github.com/alexstocker/sensorlogger/wiki/Register-devices#if-you-want-to-add-more-device-configuration-data-use-registerdevice-api-call)
 and start submitting data for example by using [sensordata](https://github.com/alexstocker/sensordata)
