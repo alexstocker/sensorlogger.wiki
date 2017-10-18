@@ -8,7 +8,6 @@ for API calls
 
 ## 4) Testing
 
-### Easy
 - Modify [sensorlogger/test/curl/post.php](https://github.com/alexstocker/sensorlogger/blob/master/tests/curl/post.php)
 and set
   - $url //uri to your installation
