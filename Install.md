@@ -6,7 +6,7 @@ SensorLogger to your owncloud apps/ directory or get it right from within the ap
 ## 3) Create a [Device Password](https://doc.owncloud.org/server/latest/user_manual/session_management.html) 
 for API calls
 
-## 4. Testing
+## 4) Testing
 
 ### Easy
 - Modify [sensorlogger/test/curl/post.php](https://github.com/alexstocker/sensorlogger/blob/master/tests/curl/post.php)
