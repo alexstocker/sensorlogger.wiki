@@ -12,6 +12,7 @@ Endpoint: apps/sensorlogger/api/v1/createlog
   "temperature":24
 }
 ```
+Example: [post.php](https://github.com/alexstocker/sensorlogger/blob/master/tests/curl/post.php)
 
 ### Extended
 
@@ -37,6 +38,7 @@ Endpoint: apps/sensorlogger/api/v1/createlog
   ]
 }
 ``` 
+Example: [post_extended.php](https://github.com/alexstocker/sensorlogger/blob/master/tests/curl/post_extend.php) 
 
 ## registerDevice
 
@@ -68,6 +70,9 @@ Endpoint: apps/sensorlogger/api/v1/registerdevice
   ]
 }
 ```
+Example: 
+- [register.php](https://github.com/alexstocker/sensorlogger/blob/master/tests/curl/register.php) 
+- [register_extend_0.php](https://github.com/alexstocker/sensorlogger/blob/master/tests/curl/register_extend_0.php)
 
 ## getDeviceDataTypes
 
@@ -78,6 +83,8 @@ Endpoint: apps/sensorlogger/api/v1/getdevicedatatypes
   "deviceId":"231d2508-786d-400d-bc35-0273a38f664d"
 }
 ```
+
+Example: [getdatatypes.php](https://github.com/alexstocker/sensorlogger/blob/master/tests/curl/getdatatypes.php) 
 
 ### Response
 
