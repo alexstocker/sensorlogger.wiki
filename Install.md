@@ -22,6 +22,6 @@ and set
 
 If this works you can go ahead.
 
-## 5) [Register devices](https://github.com/alexstocker/sensorlogger/wiki/Register-devices)
+## 5) [Register devices](https://github.com/alexstocker/sensorlogger/wiki/Register-devices#if-you-want-to-add-more-device-configuration-data-use-registerdevice-api-call)
 and start submitting data for example by using [sensordata](https://github.com/alexstocker/sensordata)
 
