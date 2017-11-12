@@ -4,6 +4,17 @@
 
 Endpoint: apps/sensorlogger/api/v1/createlog
 
+Add a SensorLog for a given deviceId
+
+Params:
+
+- deviceId (string), required
+- date (string), optional server time used if not set
+- humidity (float), optional
+- temperatur (float), optional
+
+> If given "deviceId" does not exists, a new device with this id will be created automatically.
+
 ```json
 {
   "date":"2017-03-03 12:30:47",
