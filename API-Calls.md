@@ -49,7 +49,9 @@ Endpoint: apps/sensorlogger/api/v1/createlog
   ]
 }
 ``` 
-Example: [post_extended.php](https://github.com/alexstocker/sensorlogger/blob/master/tests/curl/post_extend.php) 
+* Examples: 
+   * [post_extended.php](https://github.com/alexstocker/sensorlogger/blob/master/tests/curl/post_extend.php)
+   * [post_extended_0.php](https://github.com/alexstocker/sensorlogger/blob/master/tests/curl/post_extend_0.php) 
 
 ## registerDevice
 
