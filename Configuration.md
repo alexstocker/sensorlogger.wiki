@@ -59,3 +59,5 @@ disadvantage:
 > no configuration options
 
 ## Data Types
+
+> no configuration options
