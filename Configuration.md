@@ -1,11 +1,12 @@
 ## Dashboard
 
-### Available widget
-- Data List
-- Chart
-- Current Data
-- Live-Current Data
-- Live-Chart
+### Configuration Options
+- Widgets
+   - Data List
+   - Chart
+   - Current Data
+   - Live-Current Data
+   - Live-Chart
 
 Requirement
 - [Device](#devices) has to be available
@@ -31,10 +32,30 @@ disadvantage:
 If you have a more complexe device which provides different data like VOCs (air quality sensors) you want to make use of **RegisterDevice** API
 - [advanced](https://github.com/alexstocker/sensorlogger/wiki/API-Calls#registerdevice)
 
+advantage:
+- use almost any device
+- use almost any data
+- custom device types
+- custom data types
+- custom data units
+- custom device groups
+- custom device parent groups
 
+disadvantage:
+- not so simple
+
+### Configuration Options
+- Title
+- Group
+- Parent Group
+- Device Type
 
 ## Device Types
 
+> no configuration options
+
 ## Device Groups
+
+> no configuration options
 
 ## Data Types
