@@ -1,4 +1,5 @@
-### To register a device simply perform a createLog request
+### To register a default device simply perform a createLog request
+A default device provides temperature and humidity only like DHT22(AM2302) or DHT11 sensors.
 
 ```php
 	$url = 'http://YOUR-OWNCLOUD-INSTANCE/index.php/apps/sensorlogger/api/v1/createlog/';
