@@ -1,18 +1,24 @@
 v0.1.0
-- [ ] share sensor data to users
-- [ ] share sensor data external
-- [x] register device
-- [x] extended register device
-- [x] save sensor data
-- [x] delete sensor data
-- [x] delete device
-- [x] wipe out device and data #49
-- [x] dashboard widget list data
-- [x] dashboard widget current/last data
-- [x] dashboard widget chart
-- [x] dashboard widget real time/live data
-- [x] dashboard widget real time/live chart
+- [ ] API share sensor data to users
+- [ ] API share sensor data external
+- [x] API register device
+- [x] API extended register device
+- [x] API save sensor data
+. [x] API get data types
+- [x] UI delete sensor data
+- [x] UI delete device
+- [x] UI edit device
+- [x] UI wipe out device and data #49
+- [x] UI dashboard widget list data
+- [x] UI dashboard widget current/last data
+- [x] UI dashboard widget chart
+- [x] UI ashboard widget real time/live data
+- [x] UI dashboard widget real time/live chart
 
 v0.2.0
-- [ ] dashboard widget custom attributes (position, cols, height, colors) #26
-- [ ] background job delete data older than #46
+- [ ] UI dashboard widget custom attributes (position, cols, height, colors) #26
+- [ ] CRON background job delete data older than #46
+- [ ] API/MQTT ownTracks/Broker
+- [ ] UI edit device type
+- [ ] UI edit device group
+- [ ] UI edit data type 
