@@ -4,7 +4,7 @@ v0.1.0
 - [x] API register device
 - [x] API extended register device
 - [x] API save sensor data
-. [x] API get data types
+- [x] API get data types
 - [x] UI delete sensor data
 - [x] UI delete device
 - [x] UI edit device
