@@ -1,4 +1,4 @@
-v0.1.0
+### v0.1.0
 - [ ] API share sensor data to users
 - [ ] API share sensor data external
 - [x] API register device
@@ -15,7 +15,7 @@ v0.1.0
 - [x] UI ashboard widget real time/live data
 - [x] UI dashboard widget real time/live chart
 
-v0.2.0
+### v0.2.0
 - [ ] UI dashboard widget custom attributes (position, cols, height, colors) #26
 - [ ] CRON background job delete data older than #46
 - [ ] External Data Providers
