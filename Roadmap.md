@@ -24,7 +24,7 @@ v0.2.0
 - [ ] UI edit device group
 - [ ] UI edit data type 
 - [ ] Notifications/Actions conditions
-- [ } Notification Email (internal)
+- [ ] Notification Email (internal)
 - [ ] Notification External Gateways
    - [ ] SMS
    - [ ] Twitter
