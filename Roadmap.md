@@ -18,7 +18,19 @@ v0.1.0
 v0.2.0
 - [ ] UI dashboard widget custom attributes (position, cols, height, colors) #26
 - [ ] CRON background job delete data older than #46
-- [ ] API/MQTT ownTracks/Broker
+- [ ] External Data Providers
+   - [ ] API/MQTT ownTracks/Broker
 - [ ] UI edit device type
 - [ ] UI edit device group
 - [ ] UI edit data type 
+- [ ] Notifications/Actions conditions
+- [ } Notification Email (internal)
+- [ ] Notification External Gateways
+   - [ ] SMS
+   - [ ] Twitter
+   - [ ] Facebook
+   - [ ] SnapChat
+   - [ ] Slack
+   - [ ] Mattermost
+   - [ ] Instagram?
+   
