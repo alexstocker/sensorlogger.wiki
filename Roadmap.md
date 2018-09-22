@@ -1,4 +1,4 @@
-### v0.1.0
+### [Version 0.1.0](https://github.com/alexstocker/sensorlogger/milestone/2)
 - [ ] API share sensor data to users
 - [ ] API share sensor data external
 - [x] API register device
@@ -15,7 +15,7 @@
 - [x] UI ashboard widget real time/live data
 - [x] UI dashboard widget real time/live chart
 
-### v0.2.0
+### [Version 0.2.0](https://github.com/alexstocker/sensorlogger/milestone/1)
 - [ ] UI dashboard widget custom attributes (position, cols, height, colors) #26
 - [ ] CRON background job delete data older than #46
 - [ ] External Data Providers
