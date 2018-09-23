@@ -8,6 +8,8 @@
 - [x] UI delete sensor data
 - [x] UI delete device
 - [x] UI edit device
+- [x] UI create device type from device details on the fly
+- [x] UI create device group (and parent) from device details on the fly
 - [x] UI wipe out device and data #49
 - [x] UI dashboard widget list data
 - [x] UI dashboard widget current/last data
