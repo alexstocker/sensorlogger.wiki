@@ -15,7 +15,7 @@ Requirement
 
 ## Devices
 
-To make a device available you have **register** it
+To make a device available you have to **register** it
 
 ### Easy
 To **easy** register a device you just have to do a **simple** API **createLog** call
