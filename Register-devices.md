@@ -74,4 +74,4 @@ $url = 'http://YOUR-OWNCLOUD-INSTANCE/index.php/apps/sensorlogger/api/v1/registe
 	curl_close($ch);
 
 ```
-
+Next Step [User Dashboard](https://github.com/alexstocker/sensorlogger/wiki/Users)
