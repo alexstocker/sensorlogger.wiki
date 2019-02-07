@@ -5,3 +5,5 @@ If you want to use current stable release just login to your nextcloud or ownclo
 
 
 ### Archiv
+
+Next Step [Configuration](https://github.com/alexstocker/sensorlogger/wiki/Configuration)
