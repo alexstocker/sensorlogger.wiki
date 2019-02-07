@@ -1,3 +1,5 @@
+Please read [API](https://github.com/alexstocker/sensorlogger/wiki/API) Section too.
+
 ### To register a default device simply perform a createLog request
 A default device provides temperature and humidity only like DHT22(AM2302) or DHT11 sensors.
 
