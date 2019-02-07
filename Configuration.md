@@ -1,63 +1,8 @@
-## Dashboard
+Methods to get SensorLogger installed are described in [Installation](https://github.com/alexstocker/sensorlogger/wiki/Installation) Section
 
-### Configuration Options
-- Widgets
-   - Data List
-   - Chart
-   - Current Data
-   - Live-Current Data
-   - Live-Chart
+After you sucessfull installed SensorLogger you should add an **Device Token** aka **Device Password**. These are buildin security options of owncloud and nextcloud. This is optional. Please read their user documentation on howto do that.
 
-Requirement
-- [Device](#devices) has to be available
+* [owncloud Add Device Password](https://doc.owncloud.org/server/user_manual/session_management.html#managing-devices)
+* [nextcloud Add Device Password](https://docs.nextcloud.com/server/15/user_manual/session_management.html#managing-devices)  
 
-## List
-
-## Devices
-
-To make a device available you have to **register** it
-
-### Easy
-To **easy** register a device you just have to do a **simple** API **createLog** call
-- [simple](https://github.com/alexstocker/sensorlogger/wiki/API-Calls#simple)
-This will create/register a device automatically
-
-advantages:
-- no need to do anything else
-
-disadvantage:
-- only two data columns (temperature and humidity) available
-
-### Advanced
-If you have a more complexe device which provides different data like VOCs (air quality sensors) you want to make use of **RegisterDevice** API
-- [advanced](https://github.com/alexstocker/sensorlogger/wiki/API-Calls#registerdevice)
-
-advantage:
-- use almost any device
-- use almost any data
-- custom device types
-- custom data types
-- custom data units
-- custom device groups
-- custom device parent groups
-
-disadvantage:
-- not so simple
-
-### Configuration Options
-- Title
-- Group
-- Parent Group
-- Device Type
-
-## Device Types
-
-> no configuration options
-
-## Device Groups
-
-> no configuration options
-
-## Data Types
-
-> no configuration options
+Know you are ready to add sensor device. 
