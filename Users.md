@@ -1,4 +1,4 @@
-This document you can find usefull information about SensorLogger frontend. If you want to know how you can add sensor devices read Configuration and API section.
+This document you can find usefull information about SensorLogger frontend. If you want to know how you can add sensor devices read [Configuration](https://github.com/alexstocker/sensorlogger/wiki/Configuration) and [API](https://github.com/alexstocker/sensorlogger/wiki/API) section.
 
 ## Dashboad
 
