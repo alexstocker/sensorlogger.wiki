@@ -3,7 +3,7 @@ This document you can find usefull information about SensorLogger frontend. If y
 ## Dashboad
 
 ### Widgets
-Available Widgets
+* Available Widgets
    - Data List - Lists the latest 10 records 
    - Chart - Draw static line chart of sensor data
    - Current Data - Shows the last record
@@ -11,8 +11,13 @@ Available Widgets
    - Live-Chart - Draws almost a real-time chart
    - 24h Max Values - Lists the maximum values of the last 24 hours @deprecated
 
-Requirement
-- [Device](#devices) has to be available
+* Requirement
+   - [Device](#devices) has to be available
+   
+* Features
+   * Create Widget
+   * Delete Widget
+
 
 ## List
 
