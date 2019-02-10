@@ -18,6 +18,8 @@ This document you can find usefull information about SensorLogger frontend. If y
    * Create Widget
    * Delete Widget
 
+#### Create Widget
+![Add SensorLogger Widget to Dashboard](https://github.com/alexstocker/sensorlogger/wiki/images/add_widget.png)
 
 ## List
 
