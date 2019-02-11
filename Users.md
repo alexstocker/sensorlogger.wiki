@@ -25,6 +25,41 @@ This document you can find usefull information about SensorLogger frontend. If y
 
 ## Devices
 
+### Create Device
+In order to make use of SensorLogger you need to have access to the Device you want to log data from.
+
+Hardware you may use and SensorData you may log
+* Raspberry PI
+   * [HowTo log climate data](https://www.html5live.at/2017/03/raspberry-pi-climate-data-logger-using-adafruit-and-a-dht22/)
+* your local computer
+   * Fan speed
+   * CPU Temperature
+   * ...
+* remote server you manage
+   * Server load
+   * Memory usage
+   * Disk space
+   * ...
+* your smartphone
+   * Acceleration
+   * Gyration
+   * Battery charge
+   * GPS data
+   * ...
+* Arduino
+  * [NodeMCU Example and Python Example](https://github.com/alexstocker/sensordata)
+
+... whatever you can imagine and makes sense to you.
+
+There a two different ways to create a Device
+
+1. Simple
+2. Complex (aka Extended)
+
+Simple Devices are [created on-the-fly](https://github.com/alexstocker/sensorlogger/wiki/API#simple) while pushing log data to SensorLogger. 
+More [complex Devices need to be registered](https://github.com/alexstocker/sensorlogger/wiki/API#registerdevice) in order to get different data types assigned.
+After the device has been registered you, you need set the right dataTypeIds to to your [Extended createLog](https://github.com/alexstocker/sensorlogger/wiki/API#extended) request.
+
 ### Edit Device
 * Edit Device Name
 * Create Device Group
