@@ -58,7 +58,9 @@ There a two different ways to create a Device
 
 Simple Devices are [created on-the-fly](https://github.com/alexstocker/sensorlogger/wiki/API#simple) while pushing log data to SensorLogger. 
 More [complex Devices need to be registered](https://github.com/alexstocker/sensorlogger/wiki/API#registerdevice) in order to get different data types assigned.
-After the device has been registered you, you need set the right dataTypeIds to to your [Extended createLog](https://github.com/alexstocker/sensorlogger/wiki/API#extended) request.
+After the device has been registered you, you need to set the right dataTypeIds to to your [Extended createLog](https://github.com/alexstocker/sensorlogger/wiki/API#extended) request.
+
+If you have any questions. Please feel free to [create an usage issue](https://github.com/alexstocker/sensorlogger/issues/new?assignees=&labels=question&template=question-template.md&title=%5BUSAGE%5D).
 
 ### Edit Device
 * Edit Device Name
