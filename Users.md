@@ -30,6 +30,7 @@ This document you can find usefull information about SensorLogger frontend. If y
 * Create Device Group
 * Create Parent Device Group
 * Create Device Type
+* WipeOut Device (Delete entire Device, related Logs and DataTypes) ![WipeOut Device](https://github.com/alexstocker/sensorlogger/blob/master/img/icon-erase.svg)
 
 ![Create Device Group](https://github.com/alexstocker/sensorlogger/wiki/images/create_device-group.png)
 
