@@ -25,6 +25,17 @@ This document you can find usefull information about SensorLogger frontend. If y
 
 ## Devices
 
+### Edit Device
+![Edit Device](https://github.com/alexstocker/sensorlogger/wiki/images/edit.png)
+
+> Prior to Release 0.1.0 click on the table row to open Sidebar 
+
+* Create Device Group
+* Create Parent Device Group
+* Create Device Type
+![Edit Device](https://github.com/alexstocker/sensorlogger/wiki/images/create_device-group.png)
+
+
 ## Device Types
 
 ## Device Groups
