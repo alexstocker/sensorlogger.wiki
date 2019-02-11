@@ -47,7 +47,7 @@ Hardware you may use and SensorData you may log
    * GPS data
    * ...
 * Arduino
-  * [NodeMCU Example and Python Example](https://github.com/alexstocker/sensordata)
+  * [NodeMCU and Python Examples](https://github.com/alexstocker/sensordata)
 
 ... whatever you can imagine and makes sense to you.
 
