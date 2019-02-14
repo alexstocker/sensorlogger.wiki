@@ -5,6 +5,6 @@ After you successfully installed SensorLogger you should add a **Device Token** 
 * [owncloud Add Device Password](https://doc.owncloud.org/server/user_manual/session_management.html#managing-devices)
 * [nextcloud Add Device Password](https://docs.nextcloud.com/server/15/user_manual/session_management.html#managing-devices)  
 
-Know you are ready to add sensor device. 
+Now you are ready to add sensor device. 
 
 Next Step [Register Sensor Device](https://github.com/alexstocker/sensorlogger/wiki/Register-devices)
