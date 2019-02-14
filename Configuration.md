@@ -7,4 +7,4 @@ After you successfully installed SensorLogger you should add a **Device Token** 
 
 Now you are ready to add a sensor device. 
 
-Next Step [Register Sensor Device](https://github.com/alexstocker/sensorlogger/wiki/Register-devices)
+Next Step [Register a Sensor Device](https://github.com/alexstocker/sensorlogger/wiki/Register-devices)
