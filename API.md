@@ -109,6 +109,17 @@ Endpoint: apps/sensorlogger/api/v1/createlog
 
 Endpoint: apps/sensorlogger/api/v1/registerdevice
 
+Params:
+* deviceid(string), **required**
+* deviceName(string), optional
+* deviceType(string), optional
+* deviceGroup(string), optional
+* deviceParentGroup(string), optional
+* deviceDataTypes(array), **required**
+  * type(string), required
+  * description(string), required
+  * unit(string), required
+
 ### Example Request 
 ```json
 {
