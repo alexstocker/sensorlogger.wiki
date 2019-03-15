@@ -56,7 +56,7 @@ Endpoint: apps/sensorlogger/api/v1/createlog
     },
     {
       "dataTypeId": 3,
-      "value": 795,9
+      "value": 795.9
     }
   ]
 }
