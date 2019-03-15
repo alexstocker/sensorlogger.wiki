@@ -91,6 +91,7 @@ Endpoint: apps/sensorlogger/api/v1/createlog
 
 Endpoint: apps/sensorlogger/api/v1/registerdevice
 
+### Example Request 
 ```json
 {
   "deviceId":"231d2508-786d-400d-bc35-0273a38f664d",
@@ -113,6 +114,33 @@ Endpoint: apps/sensorlogger/api/v1/registerdevice
       "type": "co2",
       "description": "Carbon dioxide",
       "unit": "ppm"
+    }
+  ]
+}
+```
+
+### Example Success Response
+```json
+{
+  "success":true,
+  "message":"Device successfully registered",
+  "data": [
+    {
+      "id":"1",
+      "description":"Temperatur",
+      "type":"temperature",
+      "short":"\u00b0C"
+    },
+    {
+      "id":"2",
+      "description":"Luftfeuchtigkeit",
+      "type":"humidity",
+      "short":"% r.F."
+    },
+    {
+      "id":"3",
+      "description":"Carbon dioxide",
+      "type":"CO2","short":"ppm"
     }
   ]
 }
