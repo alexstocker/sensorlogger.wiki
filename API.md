@@ -130,3 +130,34 @@ Example: [getdatatypes.php](https://github.com/alexstocker/sensorlogger/blob/mas
     "short":"ppm"}
 ]
 ```
+
+## Errors
+
+### Codes
+
+* 9001 ... missing params
+* 9002 ... device already exists
+* 9404 ... not found
+* 9405 ... not allowd
+* 9999 ... unknown problem
+
+```json
+{
+  "success":false,
+  "error": { 
+    "code":9999,
+    "message":"Some Error message"
+  }
+}
+```
+
+#### Example
+```json
+{
+  "success":false,
+  "error": {
+    "code":9404,
+    "message":"Device #000e643ee8-0f9f-11e7-93ae-92361f002675 not registered"
+  }
+}
+```
