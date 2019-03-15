@@ -1,3 +1,19 @@
+- [createLog](#createlog)
+  * [Simple](#simple)
+    + [Example Request](#example-request)
+    + [Example Success Response](#example-success-response)
+  * [Extended](#extended)
+    + [Example Request](#example-request-1)
+    + [Example Success Response](#example-success-response-1)
+- [registerDevice](#registerdevice)
+  * [Example Request](#example-request-2)
+  * [Example Success Response](#example-success-response-2)
+- [getDeviceDataTypes](#getdevicedatatypes)
+  * [Response](#response)
+- [Errors](#errors)
+  * [Codes](#codes)
+  * [Example](#example)
+
 ## createLog
 
 ### Simple
@@ -213,7 +229,7 @@ Example: [getdatatypes.php](https://github.com/alexstocker/sensorlogger/blob/mas
 }
 ```
 
-#### Example
+### Example
 ```json
 {
   "success":false,
