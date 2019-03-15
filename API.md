@@ -56,6 +56,8 @@ Example: [post.php](https://github.com/alexstocker/sensorlogger/blob/master/test
 
 Endpoint: apps/sensorlogger/api/v1/createlog
 
+> To be able to store an extended log successfully [registration](#registerdevice) of the device is **required**
+
 #### Example Request
 ```json
 {
