@@ -15,6 +15,8 @@ Params:
 
 > If given "deviceId" does not exists, a new device with this id will be created automatically.
 
+
+#### Example Request
 ```json
 {
   "date":"2017-03-03 12:30:47",
@@ -23,12 +25,18 @@ Params:
   "temperature":24
 }
 ```
+#### Example Success Response
+```json
+
+```
+
 Example: [post.php](https://github.com/alexstocker/sensorlogger/blob/master/tests/curl/post.php)
 
 ### Extended
 
 Endpoint: apps/sensorlogger/api/v1/createlog
 
+#### Example Request
 ```json
 {
   "date":"2017-03-03 12:30:47",
@@ -36,19 +44,41 @@ Endpoint: apps/sensorlogger/api/v1/createlog
   "data" : [
     {
       "dataTypeId": 1,
-      "value": 37.012
+      "value": -0.3
     },
     {
       "dataTypeId": 2,
-      "value": 9.225
+      "value": 19
     },
     {
-      "dataTypeId": 2,
-      "value": 3124
+      "dataTypeId": 3,
+      "value": 795,9
     }
   ]
 }
 ``` 
+#### Example Success Response
+```json
+{
+  "success":true,
+  "message": "Sensor Log successfully stored",
+  "data": [
+    {
+      "dataTypeId":1,
+      "value":-0.3
+    },
+    {
+      "dataTypeId":2,
+      "value":19
+    },
+    {
+      "dataTypeId":3,
+      "value":795.9
+    }
+  ]
+}
+```
+
 * Examples: 
    * [post_extended.php](https://github.com/alexstocker/sensorlogger/blob/master/tests/curl/post_extend.php)
    * [post_extended_0.php](https://github.com/alexstocker/sensorlogger/blob/master/tests/curl/post_extend_0.php) 
