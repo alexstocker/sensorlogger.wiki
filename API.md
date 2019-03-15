@@ -20,14 +20,18 @@ Params:
 ```json
 {
   "date":"2017-03-03 12:30:47",
-  "humidity":34.700000762939,
   "deviceId":"f7645058-fe8c-11e6-bc64-92361f002671",
+  "humidity":34.700000762939,
   "temperature":24
 }
 ```
 #### Example Success Response
 ```json
-
+{
+  "success":true,
+  "message":"Sensor Log successfully stored",
+  "data":null
+}
 ```
 
 Example: [post.php](https://github.com/alexstocker/sensorlogger/blob/master/tests/curl/post.php)
