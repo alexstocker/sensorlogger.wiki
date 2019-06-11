@@ -229,7 +229,7 @@ Example: [getdatatypes.php](https://github.com/alexstocker/sensorlogger/blob/mas
 * 9001 ... missing params
 * 9002 ... device already exists
 * 9404 ... not found
-* 9405 ... not allowd
+* 9405 ... not allowed
 * 9999 ... unknown problem
 
 ```json
