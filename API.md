@@ -18,7 +18,7 @@
 
 ### Simple
 
-Endpoint: apps/sensorlogger/api/v1/createlog
+**Endpoint: /apps/sensorlogger/api/v1/createlog**
 
 Add a SensorLog for a given deviceId
 
@@ -54,7 +54,7 @@ Example: [post.php](https://github.com/alexstocker/sensorlogger/blob/master/test
 
 ### Extended
 
-Endpoint: apps/sensorlogger/api/v1/createlog
+**Endpoint: /apps/sensorlogger/api/v1/createlog**
 
 > To be able to store an extended log successfully [registration](#registerdevice) of the device is **required**
 
@@ -107,7 +107,7 @@ Endpoint: apps/sensorlogger/api/v1/createlog
 
 ## registerDevice
 
-Endpoint: apps/sensorlogger/api/v1/registerdevice
+**Endpoint: /apps/sensorlogger/api/v1/registerdevice**
 
 Params:
 * deviceId(string), **required**
@@ -180,7 +180,7 @@ Example:
 
 ## getDeviceDataTypes
 
-Endpoint: apps/sensorlogger/api/v1/getdevicedatatypes
+**Endpoint: /apps/sensorlogger/api/v1/getdevicedatatypes**
 
 ```json
 {
