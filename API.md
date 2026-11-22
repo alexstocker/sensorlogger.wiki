@@ -14,6 +14,15 @@
   * [Codes](#codes)
   * [Example](#example)
 
+## Demo scripts
+
+The repository includes a command-line demo for registering a device, listing its data types, and sending simulated simple or extended readings:
+
+- [sensorlogger-demo.php](https://github.com/alexstocker/sensorlogger/blob/0.1-devel/scripts/sensorlogger-demo.php)
+- [sensorlogger-demo.sh](https://github.com/alexstocker/sensorlogger/blob/0.1-devel/scripts/sensorlogger-demo.sh) sends readings repeatedly at a configurable interval.
+
+The PHP script supports the `register`, `types`, `basic`, and `extended` commands. It reads `SENSORLOGGER_URL`, `SENSORLOGGER_USERNAME`, `SENSORLOGGER_APP_PASSWORD`, and `SENSORLOGGER_DEVICE_ID` from the process environment. In the [owncloud-docker-development setup](https://github.com/alexstocker/owncloud-docker-development), it also reads these variables from the root `.env`; exported shell variables take precedence. Use an ownCloud app password, not the account password. See the [development setup instructions](https://github.com/alexstocker/owncloud-docker-development#sensorlogger-api-demo-scripts) for configuration details.
+
 ## createLog
 
 ### Simple
@@ -27,7 +36,7 @@ Params:
 - deviceId (string), required
 - date (string), optional server time used if not set
 - humidity (float), optional
-- temperatur (float), optional
+- temperature (float), optional
 
 > If given "deviceId" does not exists, a new device with this id will be created automatically.
 
@@ -46,11 +55,9 @@ Params:
 {
   "success":true,
   "message":"Sensor Log successfully stored",
-  "data":null
+  "data":[]
 }
 ```
-
-Example: [post.php](https://github.com/alexstocker/sensorlogger/blob/master/tests/curl/post.php)
 
 ### Extended
 
@@ -100,10 +107,6 @@ Example: [post.php](https://github.com/alexstocker/sensorlogger/blob/master/test
   ]
 }
 ```
-
-* Examples: 
-   * [post_extended.php](https://github.com/alexstocker/sensorlogger/blob/master/tests/curl/post_extend.php)
-   * [post_extended_0.php](https://github.com/alexstocker/sensorlogger/blob/master/tests/curl/post_extend_0.php) 
 
 ## registerDevice
 
@@ -174,13 +177,11 @@ Params:
   ]
 }
 ```
-Example: 
-- [register.php](https://github.com/alexstocker/sensorlogger/blob/master/tests/curl/register.php) 
-- [register_extend_0.php](https://github.com/alexstocker/sensorlogger/blob/master/tests/curl/register_extend_0.php)
-
 ## getDeviceDataTypes
 
 **Endpoint: /apps/sensorlogger/api/v1/getdevicedatatypes**
+
+Send a POST request with the device UUID:
 
 ```json
 {
@@ -188,12 +189,13 @@ Example:
 }
 ```
 
-Example: [getdatatypes.php](https://github.com/alexstocker/sensorlogger/blob/master/tests/curl/getdatatypes.php) 
-
-### Response
+The successful response contains the device's registered data types in `data`:
 
 ```json
-[
+{
+  "success": true,
+  "message": "DataTypes for Device #231d2508-786d-400d-bc35-0273a38f664d",
+  "data": [
   {
     "id":"4",
     "description":"Carbon monoxide",
@@ -219,7 +221,8 @@ Example: [getdatatypes.php](https://github.com/alexstocker/sensorlogger/blob/mas
     "description":"Methane",
     "type":"CH4",
     "short":"ppm"}
-]
+  ]
+}
 ```
 
 ## Errors
